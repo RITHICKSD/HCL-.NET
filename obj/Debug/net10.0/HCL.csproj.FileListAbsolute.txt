@@ -12,3 +12,4 @@ E:\HCL\obj\Debug\net10.0\ref\HCL.dll
 E:\HCL\bin\Debug\net10.0\HCL.exe
 E:\HCL\bin\Debug\net10.0\HCL.runtimeconfig.json
 E:\HCL\obj\Debug\net10.0\HCL.genruntimeconfig.cache
+E:\HCL\obj\Debug\net10.0\HCL.sourcelink.json
